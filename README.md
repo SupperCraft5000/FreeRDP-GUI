@@ -32,3 +32,12 @@ Ist „Zertifikat ignorieren“ abgeschaltet, merkt sich `xfreerdp3` das Zertifi
 | Einstellungen | `~/.config/xfreerdp-gui/config.json` |
 | Profile | `~/.config/xfreerdp-gui/profiles/` |
 | Startskripte | `~/.local/share/xfreerdp-gui/launchers/` |
+
+## License
+
+Copyright (C) 2026 SupperCraft5000
+
+Licensed under the No-AI-Training Copyleft License 1.0, see [LICENSE](LICENSE).
+You may use, modify and share the code, including with AI tools. Using it to train AI models is prohibited.
+Third-party components keep their own licenses.
+Earlier versions were released under the GPL-3.0.
